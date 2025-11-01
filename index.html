@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miracle Assist - Your Financial Partner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">MA</div>
+                    <div class="logo-text">Miracle Assist</div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="btn btn-primary">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image Slider -->
+    <section id="home" class="finance-hero-section">
+        <!-- Image Slider -->
+        <div class="finance-hero-slider">
+            <div class="finance-slider-container">
+                <div class="finance-slider-wrapper">
+                    <div class="finance-slide active" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=800&fit=crop')"></div>
+                    <div class="finance-slide" style="background-image: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=800&fit=crop')"></div>
+                    <div class="finance-slide" style="background-image: url('https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=1200&h=800&fit=crop')"></div>
+                    <div class="finance-slide" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=800&fit=crop')"></div>
+                    <div class="finance-slide" style="background-image: url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=1200&h=800&fit=crop')"></div>
+                </div>
+
+                <!-- Controls -->
+                <div class="finance-slider-controls">
+                    <button class="finance-slider-btn prev" id="financePrevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="finance-slider-btn next" id="financeNextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+                <!-- Indicators -->
+                <div class="finance-slider-indicators">
+                    <span class="finance-indicator active" data-slide="0"></span>
+                    <span class="finance-indicator" data-slide="1"></span>
+                    <span class="finance-indicator" data-slide="2"></span>
+                    <span class="finance-indicator" data-slide="3"></span>
+                    <span class="finance-indicator" data-slide="4"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="finance-hero-container">
+            <div class="finance-hero-content">
+                <h1 class="finance-hero-title">
+                    Achieve Financial <span>Freedom</span> with Miracle Assist
+                </h1>
+                <p class="finance-hero-subtitle">
+                    We provide innovative financial solutions to help you grow your wealth,
+                    secure your future, and achieve your financial goals with confidence.
+                </p>
+                <div class="finance-hero-btns">
+                    <a href="#contact" class="finance-btn finance-btn-primary">Get Started</a>
+                    <a href="#services" class="finance-btn finance-btn-outline">Learn More</a>
+                </div>
+                <div class="finance-hero-stats">
+                    <div class="finance-stat-item">
+                        <div class="finance-stat-number">5000+</div>
+                        <div class="finance-stat-text">Happy Clients</div>
+                    </div>
+                    <div class="finance-stat-item">
+                        <div class="finance-stat-number">₹500Cr+</div>
+                        <div class="finance-stat-text">Assets Managed</div>
+                    </div>
+                    <div class="finance-stat-item">
+                        <div class="finance-stat-number">98%</div>
+                        <div class="finance-stat-text">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="finance-floating-card card-1">
+            <h3>Investment Planning</h3>
+            <p>Smart strategies for growth</p>
+        </div>
+        <div class="finance-floating-card card-2">
+            <h3>Wealth Management</h3>
+            <p>Protect and grow your assets</p>
+        </div>
+        <div class="finance-floating-card card-3">
+            <h3>Retirement Solutions</h3>
+            <p>Secure your future</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Miracle Assist?</h2>
+            <p class="section-subtitle">We offer comprehensive financial solutions tailored to your unique needs and goals.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Expert Analysis</h3>
+                    <p>Our team of financial experts uses data-driven insights to create personalized strategies for maximum returns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Safe</h3>
+                    <p>Your financial security is our top priority. We implement industry-leading security measures to protect your assets.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Processing</h3>
+                    <p>Experience quick and efficient financial services with our streamlined processes and dedicated support team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">We offer a wide range of financial services to help you achieve your goals.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Investment Advisory</h3>
+                        <p>Personalized investment strategies tailored to your financial goals, risk tolerance, and time horizon.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Wealth Management</h3>
+                        <p>Comprehensive wealth management services designed to grow and protect your assets over time.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Retirement Planning</h3>
+                        <p>Secure your retirement with our comprehensive planning services and sustainable income strategies.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Don't just take our word for it - hear from our satisfied clients.</p>
+            <div class="testimonials-slider">
+                <div class="testimonials-wrapper" id="testimonialsWrapper">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">RK</div>
+                        <p class="testimonial-text">"Miracle Assist transformed my financial planning. Their expert guidance helped me achieve my investment goals faster than I expected. Highly recommended!"</p>
+                        <div class="testimonial-author">Rajesh Kumar</div>
+                        <div class="testimonial-role">Business Owner</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">PS</div>
+                        <p class="testimonial-text">"The team at Miracle Assist provided exceptional service. They helped me create a retirement plan that gives me peace of mind about my future."</p>
+                        <div class="testimonial-author">Priya Sharma</div>
+                        <div class="testimonial-role">Corporate Executive</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">AK</div>
+                        <p class="testimonial-text">"I've been working with Miracle Assist for over 5 years, and they've consistently helped my investments grow while managing risks effectively."</p>
+                        <div class="testimonial-author">Amit Kumar</div>
+                        <div class="testimonial-role">Entrepreneur</div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <div class="testimonial-dot active" data-slide="0"></div>
+                    <div class="testimonial-dot" data-slide="1"></div>
+                    <div class="testimonial-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Financial Future?</h2>
+                <p>Join thousands of satisfied clients who trust Miracle Assist with their financial goals.</p>
+                <a href="#contact" class="btn btn-light">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions? We're here to help. Send us a message and we'll respond as soon as possible.</p>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Our Location</h3>
+                            <p>123 Financial District, Mumbai, Maharashtra 400001</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone Number</h3>
+                            <p>+91-22-XXXX-XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email Address</h3>
+                            <p>info@miracleassist.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Working Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Miracle Assist</h4>
+                    <p>Your trusted partner in financial growth and security. We provide innovative solutions to help you achieve your financial dreams.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Investment Advisory</a></li>
+                        <li><a href="#">Wealth Management</a></li>
+                        <li><a href="#">Retirement Planning</a></li>
+                        <li><a href="#">Tax Optimization</a></li>
+                        <li><a href="#">Insurance Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Financial District, Mumbai</p>
+                    <p><i class="fas fa-phone-alt"></i> +91-22-XXXX-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> info@miracleassist.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Miracle Assist. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
